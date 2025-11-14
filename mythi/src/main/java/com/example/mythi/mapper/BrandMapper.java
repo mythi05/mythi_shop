@@ -1,0 +1,29 @@
+package com.example.mythi.mapper;
+
+import com.example.mythi.dto.BrandDto;
+import com.example.mythi.entity.Brand;
+
+public class BrandMapper {
+
+    public static BrandDto toDto(Brand b) {
+        if (b == null) return null;
+        return BrandDto.builder()
+                .id(b.getId())
+                .name(b.getName())
+                .slug(b.getSlug())
+                .image(b.getImage())
+                .description(b.getDescription())
+                .build();
+    }
+
+    public static Brand toEntity(BrandDto dto) {
+        if (dto == null) return null;
+        return Brand.builder()
+                .id(dto.getId())
+                .name(dto.getName())
+                .slug(dto.getSlug())
+                .image(dto.getImage())
+                .description(dto.getDescription())
+                .build();
+    }
+}

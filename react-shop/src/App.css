@@ -1,0 +1,386 @@
+/* 🌟 RESET & FONT CHUNG */
+body {
+  font-family: 'Poppins', 'Segoe UI', Tahoma, sans-serif;
+  margin: 0;
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 🌟 KHUNG TỔNG */
+.admin-wrapper {
+  background-color: #f4f6f9;
+  min-height: 100vh;
+}
+
+/* 🌟 HEADER / THANH MENU */
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #1976d2;
+  color: white;
+  padding: 12px 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-menu a:hover {
+  color: #bbdefb;
+}
+
+/* 🌟 NÚT ĐĂNG XUẤT */
+.logout-btn {
+  background-color: #e53935;
+  border: none;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #c62828;
+}
+
+/* 🌟 KHU VỰC NỘI DUNG */
+.admin-content {
+  padding: 30px;
+}
+
+/* 🌟 TIÊU ĐỀ TRANG */
+h2 {
+  color: #1a1a1a;
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* 🌟 THÔNG BÁO */
+.message {
+  text-align: center;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+.message.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+.message.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+
+form input,
+form select,
+.search-section input,
+.search-section select {
+  
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* 🌟 BUTTON CHUNG */
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* 🌈 MÀU NÚT CHÍNH */
+.btn-primary { background-color: #007bff; color: white; }
+.btn-success { background-color: #28a745; color: white; }
+.btn-warning { background-color: #ffc107; color: #222; }
+.btn-danger  { background-color: #dc3545; color: white; }
+.btn-secondary { background-color: #6c757d; color: white; }
+.btn-info { background-color: #17a2b8; color: white; }
+
+/* 🌟 BẢNG DỮ LIỆU */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background-color: #007bff;
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+tr:nth-child(even) { background-color: #f9f9f9; }
+tr:hover { background-color: #e9f5ff; }
+
+/* 🌟 TRANG CHỦ */
+.home-container {
+  text-align: center;
+  padding: 40px;
+}
+
+.home-container h2 {
+  color: #333;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.link-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  list-style: none;
+  padding: 0;
+}
+
+.link-item {
+  background: white;
+  border-radius: 14px;
+  padding: 25px 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.link-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.link-item a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #1a73e8;
+  font-size: 1.1rem;
+  transition: color 0.3s;
+}
+
+.link-item a:hover {
+  color: #0b5ed7;
+}
+
+/* 🌟 RESPONSIVE */
+@media (max-width: 768px) {
+  form,
+  .search-section {
+    flex-direction: column;
+  }
+
+  table th,
+  table td {
+    font-size: 0.85rem;
+    padding: 10px 8px;
+  }
+
+  button {
+    font-size: 0.85rem;
+    padding: 6px 10px;
+  }
+}
+.search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #f9fafb;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  align-items: center;
+  justify-content: center;
+}
+
+.search-bar input,
+.search-bar select {
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  min-width: 140px;
+  transition: all 0.2s ease;
+}
+
+.search-bar input:focus,
+.search-bar select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #2563eb;
+}
+
+.btn-secondary {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.btn-secondary:hover {
+  background-color: #d1d5db;
+}
+
+/* Responsive cho màn hình nhỏ */
+@media (max-width: 768px) {
+  .search-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-bar input,
+  .search-bar select,
+  .search-bar button {
+    width: 100%;
+  }
+}
+/* ... (GIỮ NGUYÊN CÁC STYLE CSS KHÁC) ... */
+
+/* ================================================= */
+/* 🔑 STYLE RIÊNG CHO TRANG VÀ FORM ĐĂNG NHẬP */
+/* ================================================= */
+
+.login-page-container {
+    /* Đảm bảo toàn bộ trang đăng nhập được căn giữa */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #f4f6f9;
+}
+
+.login-card {
+    /* Khung chứa form (tương đương với div bao ngoài) */
+    background-color: white;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 40px;
+    width: 100%;
+    max-width: 400px; /* Chiều rộng tối đa */
+    text-align: center;
+}
+
+.login-title {
+    /* Tiêu đề "Đăng nhập" */
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1976d2;
+    margin-bottom: 30px;
+}
+
+/* GHI ĐÈ STYLE FORM CHUNG CHO FORM ĐĂNG NHẬP */
+.login-form {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px; 
+    padding: 0; 
+    box-shadow: none; 
+    background-color: transparent; 
+    width: 100%;
+}
+
+.login-form input {
+    /* CHỈNH SỬA QUAN TRỌNG: 
+       Đảm bảo width: 100% và thêm box-sizing: border-box 
+       để padding không làm input bị tràn ra ngoài. */
+       
+    width: 100%; 
+    box-sizing: border-box; /* Rất quan trọng để width 100% hoạt động đúng */
+    padding: 12px 15px; 
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.login-form button {
+    /* Nút Đăng nhập chiếm TOÀN BỘ chiều rộng */
+    width: 100%;
+    margin-top: 10px; 
+    padding: 12px 15px;
+    font-size: 1rem;
+    background-color: #1976d2; 
+    color: white;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.login-form button:hover {
+    background-color: #1565c0;
+}
+
+
+.login-footer {
+    margin-top: 20px;
+    color: #999;
+    font-size: 0.85rem;
+}
